@@ -10,7 +10,7 @@
   "license": "ISC",
   "dependencies": {
     "async": "^2.1.2",
-    "tedious": "^1.14.0"
+    "tedious": "^20.6.0"
   },
   "devDependencies": {},
   "description": ""
